@@ -1,0 +1,15 @@
+# Python virtual environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Script outputs 
+results/
+
+# Clarity exports contain patient identifiers (MRNs): never commit
+clarity_fusions_*.csv
+
+# Editor / tool settings
+.idea/
+.claude/
+
